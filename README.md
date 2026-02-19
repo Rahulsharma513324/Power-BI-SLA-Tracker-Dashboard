@@ -1,5 +1,5 @@
 
-![Dashboard Preview](SLA_Dashboard_Preview.png)
+![Dashboard Preview](SLA%20Dashboard-Preview.png)
 
 # Data Governance SLA Tracker Dashboard
 
